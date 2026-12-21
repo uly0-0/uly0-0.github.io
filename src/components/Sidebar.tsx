@@ -17,21 +17,13 @@ export default function Sidebar() {
   const navItems = [
     { label: 'about', id: 'about', href: null },
     { label: 'experience', id: 'experience', href: null },
+    { label: 'certifications', id: 'certifications', href: null },
     { label: 'projects', id: 'projects', href: null },
     { label: 'Blog', id: 'writing', href: '/writing' },
   ];
 
   return (
     <>
-      <style>{`
-        .icon-wrapper {
-          display: inline-block;
-          transition: filter 0.3s ease;
-        }
-        a:hover .icon-wrapper {
-          filter: brightness(0.9) saturate(1) hue-rotate(180deg) !important;
-        }
-      `}</style>
       {/* Desktop Sidebar — sticky */}
       <aside className="hidden lg:flex lg:flex-col lg:justify-between lg:sticky lg:top-0 lg:h-screen lg:w-1/3 lg:px-12 lg:py-24 bg-navy-900">
         <div>
@@ -84,10 +76,10 @@ export default function Sidebar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 title={link.name}
-                className="text-slate-400 hover:text-teal-400 transition-colors hover:scale-110 duration-300"
+                className="text-slate-400 hover:text-skyblue-500 transition-all hover:-translate-y-0.5 duration-300"
               >
                 {iconPath && (
-                  <div className="icon-wrapper" style={{ filter: 'brightness(0.6) saturate(0.8)' }}>
+                  <div className="icon-wrapper">
                     <img src={iconPath} alt={link.name} width={24} height={24} />
                   </div>
                 )}
@@ -119,10 +111,10 @@ export default function Sidebar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 title={link.name}
-                className="text-slate-400 hover:text-teal-400 transition-colors"
+                className="text-slate-400 hover:text-skyblue-500 transition-colors"
               >
                 {iconPath && (
-                  <div className="icon-wrapper" style={{ filter: 'brightness(0.6) saturate(0.8)' }}>
+                  <div className="icon-wrapper">
                     <img src={iconPath} alt={link.name} width={20} height={20} />
                   </div>
                 )}

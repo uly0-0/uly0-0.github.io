@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import ThemeToggle from '@/components/ThemeToggle';
 import {
   getWritingHref,
   getWritingLinkLabel,
@@ -11,7 +12,8 @@ export default function AllWriting() {
   const articles = writingEntries;
 
   return (
-    <div className="min-h-screen bg-navy-900 px-6 sm:px-12 lg:px-24 py-16">
+    <div className="min-h-screen bg-navy-900 px-6 sm:px-12 lg:px-24 py-16 transition-colors duration-300">
+      <ThemeToggle />
       {/* Back link */}
       <div className="mb-10">
         <Link

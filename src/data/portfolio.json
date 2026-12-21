@@ -45,6 +45,24 @@
       "tech": ["Windows OS", "Network Administration", "Hardware Repair", "Data Backup & Recovery", "Wireless Networking"]
     }
   ],
+  "certifications": [
+    {
+      "id": 1,
+      "title": "Microsoft Certified: Azure Fundamentals",
+      "issuer": "Microsoft",
+      "date": "October 2026",
+      "image": "/images/certifications/az900.png",
+      "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/UlyssesOchoa-3120/D5EF1E5254486C29?sharingId=5916F62ABAF67BE4"
+    },
+    {
+      "id": 2,
+      "title": "Certified in Cybersecurity (CC)",
+      "issuer": "ISC2",
+      "date": "August 2026",
+      "image": "/images/certifications/isc2-cc.png",
+      "credentialUrl": "https://www.credly.com/badges/a00829ab-c38f-4644-a9ec-93a50cfb1d18"
+    }
+  ],
   "projects": [
     {
       "id": 1,

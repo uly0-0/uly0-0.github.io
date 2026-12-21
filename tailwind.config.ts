@@ -11,19 +11,24 @@ const config: Config = {
     extend: {
       colors: {
         navy: {
-          900: "#0f1c30",
-          800: "#0f1419",
-          700: "#1a1f36",
+          900: "rgb(var(--navy-900) / <alpha-value>)",
+          800: "rgb(var(--navy-800) / <alpha-value>)",
+          700: "rgb(var(--navy-700) / <alpha-value>)",
         },
         skyblue: {
-          400: "#64beff",
-          500: "#64beff",
-          700: "#2d6a9f",
+          400: "rgb(var(--skyblue-400) / <alpha-value>)",
+          500: "rgb(var(--skyblue-500) / <alpha-value>)",
+          700: "rgb(var(--skyblue-700) / <alpha-value>)",
         },
         slate: {
-          400: "#bababa",
-          300: "#ccd6f6",
-          200: "#e6f1ff",
+          200: "rgb(var(--slate-200) / <alpha-value>)",
+          300: "rgb(var(--slate-300) / <alpha-value>)",
+          400: "rgb(var(--slate-400) / <alpha-value>)",
+          500: "rgb(var(--slate-500) / <alpha-value>)",
+          600: "rgb(var(--slate-600) / <alpha-value>)",
+        },
+        teal: {
+          400: "rgb(var(--teal-400) / <alpha-value>)",
         },
       },
       fontFamily: {

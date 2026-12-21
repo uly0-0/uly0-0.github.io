@@ -18,7 +18,7 @@ export default function Experience() {
               animationFillMode: 'forwards',
             }}
           >
-            <div className="group relative border-l-2 border-skyblue-700 pl-6 hover:border-skyblue-500 transition-colors duration-300 py-4 rounded-r-lg hover:bg-skyblue-500/5 hover:shadow-[inset_0_0_0_1px_rgba(100,190,255,0.08)]">
+            <div className="group relative border-l-2 border-skyblue-700 pl-6 hover:border-skyblue-500 transition-colors duration-300 py-4 rounded-r-lg hover:bg-skyblue-500/5 hover:translate-x-1">
               <a
                 href={job.companyUrl}
                 target="_blank"
