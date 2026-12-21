@@ -23,11 +23,11 @@ export default function Section({ id, title, children }: SectionProps) {
         animationFillMode: 'forwards',
       }}
     >
-      <div className="flex items-center mb-12 gap-4 lg:hidden">
+      <div className="flex items-center mb-10 gap-4 lg:hidden">
         <span className="text-teal-400 font-mono text-lg">
         </span>
         <h2 className="text-3xl font-bold text-skyblue-400">{title}</h2>
-        <div className="hidden sm:flex-1 sm:h-0.5 sm:bg-gradient-to-r sm:from-teal-400 sm:to-transparent sm:ml-4"></div>
+        <div className="hidden sm:flex-1 sm:h-0.5 sm:bg-gradient-to-r sm:from-skyblue-500/60 sm:to-transparent sm:ml-4"></div>
       </div>
       {children}
     </section>

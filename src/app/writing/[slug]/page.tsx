@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
+import ThemeToggle from '@/components/ThemeToggle';
 import { notFound } from 'next/navigation';
 import {
   getPublicAssetHref,
@@ -296,7 +297,8 @@ export default async function WritingArticlePage({ params }: { params: Promise<{
   const sourceLabel = article.url ? getWritingSourceLabel(article) : null;
 
   return (
-    <div className="min-h-screen bg-navy-900 px-6 sm:px-12 lg:px-24 py-16">
+    <div className="min-h-screen bg-navy-900 px-6 sm:px-12 lg:px-24 py-16 transition-colors duration-300">
+      <ThemeToggle />
       <div className="mb-10">
         <Link
           href="/writing"

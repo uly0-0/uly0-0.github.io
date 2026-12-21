@@ -25,7 +25,7 @@ export default function Projects() {
               onClick={() => window.open(project.external || project.github || '#', '_blank', 'noopener,noreferrer')}
             >
               <div className="absolute inset-0 bg-gradient-to-r from-slate-400/10 to-transparent rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="relative bg-navy-800 rounded-lg p-6 border border-skyblue-700/30 group-hover:border-skyblue-500/50 transition-colors duration-300">
+              <div className="relative bg-navy-800 rounded-xl p-6 border border-navy-700 shadow-sm group-hover:border-skyblue-500/60 group-hover:-translate-y-0.5 group-hover:shadow-lg transition-all duration-300">
                 {/* Project Image Placeholder */}
                 <div className="h-60 bg-gradient-to-br from-navy-700 to-navy-900 rounded mb-6 flex items-center justify-center text-slate-500">
                   {project.image ? (
