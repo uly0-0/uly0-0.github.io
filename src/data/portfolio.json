@@ -22,27 +22,56 @@
     }
   ],
   "about": {
-    "intro": "I'm a Computer Science graduate with a concentration in Advanced Cybersecurity and a strong foundation in IT systems, networking, and database management. My current focus is on cybersecurity, with a particular interest in digital forensics and incident response.",
-    "bio": "Previously, I worked as a IT Technician at Firebaugh Las Deltas Unified School District where I was able to gain a solid foundation in IT support, network administration, and system maintenance. In addition to my IT background, I have worked on several technical projects that reflect my growing expertise in cybersecurity. This includes deploying cloud-based infrastructure and managing SQL databases for a web application, as well as developing machine learning models for phishing detection. Through these projects, I have gained experience in secure system design, along with exposure to various tools and technologies commonly used in the cybersecurity field."
-    },
+    "intro": "I'm a Computer Science graduate with a concentration in Advanced Cybersecurity and a strong foundation in IT systems, networking, and database management. I'm currently pursuing an M.S. in Cybersecurity & Information Assurance at Western Governors University, with a particular interest in digital forensics and incident response.",
+    "bio": "I currently work as an Information Technology Technician for the County of Madera, where I manage Active Directory accounts, resolve account lockouts, and re-image workstations to security baselines. I also serve as the solo developer on a proof-of-concept IT operations dashboard (React, TypeScript, ASP.NET Core/C#, SQL Server, SignalR) that gives county IT teams a near-real-time view of incidents, alerts, and system health. Before that, I built a foundation in IT support, network administration, and system maintenance at Firebaugh Las Deltas Unified School District. Outside of work, I've completed projects in SIEM deployment, vulnerability assessment, digital forensics, and machine learning for phishing detection, and I hold the ISC2 Certified in Cybersecurity and Microsoft Azure Fundamentals certifications."
+  },
   "experience": [
     {
       "id": 1,
-      "company": "Firebaugh Las Deltas Unified School District",
-      "companyUrl": "https://www.fldusd.org/",
-      "position": "Information Technology Technician (Volunteer)",
-      "date": "June - September 2025",
-      "description": "Returned as a volunteer to support ongoing IT operations ahead of the new school year. Assisted staff with hardware refreshes, device imaging, and software configurations across sites. Helped audit and document network assets and wrote scripts to automate Active Directory management.",
-      "tech": ["Windows OS", "Network Configuration", "Hardware Troubleshooting", "Active Directory", "Device Imaging"]
+      "company": "County of Madera",
+      "companyUrl": "https://www.maderacounty.com/",
+      "position": "Information Technology Technician",
+      "date": "August 2026 - Present",
+      "description": "I manage the Active Directory account lifecycle for the county, applying least-privilege access controls, tracing account lockouts back to their source to guard against unauthorized access attempts, and re-imaging workstations so endpoints meet security baselines. I document every resolution in ServiceNow to keep clear, audit-ready records. Alongside that day-to-day work, I was assigned as the solo developer on a proof-of-concept IT operations dashboard that gives county IT teams a near-real-time view of incidents, alerts, and system health. It pulls from ITSM, monitoring, logging, communications, and endpoint security platforms through read-only REST integrations, and its drill-down views, outage banners, and office TV displays cut critical-alert noise by about 80%. I secured it with role- and team-based authorization and single sign-on, wrote an API key and secrets management standard informed by OWASP and NIST guidance, and worked directly with IT teams to gather requirements and document the architecture.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "ASP.NET Core / C#",
+        "SQL Server",
+        "SignalR",
+        "Active Directory",
+        "ServiceNow"
+      ]
     },
     {
       "id": 2,
       "company": "Firebaugh Las Deltas Unified School District",
       "companyUrl": "https://www.fldusd.org/",
+      "position": "Information Technology Technician (Volunteer)",
+      "date": "June - September 2025",
+      "description": "Returned as a volunteer to support ongoing IT operations ahead of the new school year. Assisted staff with hardware refreshes, device imaging, and software configurations across sites. Helped audit and document network assets and wrote scripts to automate Active Directory management.",
+      "tech": [
+        "Windows OS",
+        "Network Configuration",
+        "Hardware Troubleshooting",
+        "Active Directory",
+        "Device Imaging"
+      ]
+    },
+    {
+      "id": 3,
+      "company": "Firebaugh Las Deltas Unified School District",
+      "companyUrl": "https://www.fldusd.org/",
       "position": "Information Technology Technician",
       "date": "June - August, 2016 - 2019",
       "description": "Provided technical support and system maintenance for a school district environment, diagnosing and resolving hardware and software issues to ensure minimal downtime, and ensuring secure handling of data through regular backups and updates. Assisted in improving network infrastructure by configuring wireless access points and organizing network distribution systems.",
-      "tech": ["Windows OS", "Network Administration", "Hardware Repair", "Data Backup & Recovery", "Wireless Networking"]
+      "tech": [
+        "Windows OS",
+        "Network Administration",
+        "Hardware Repair",
+        "Data Backup & Recovery",
+        "Wireless Networking"
+      ]
     }
   ],
   "certifications": [
@@ -69,7 +98,12 @@
       "title": "Digital Forensics Image Analysis",
       "description": "A digital forensics analysis project focusing on the analysis of files for evidence recovery. A forensic investigation report detailing the process of analyzing a file for evidence recovery, including the use of various forensic tools and techniques to extract and interpret data relevant to a hypothetical case study.",
       "image": "/images/digitalfingerprint.jpg",
-      "tech": ["Autopsy", "FTK Imager", "Digital Forensics", "Evidence Recovery"],
+      "tech": [
+        "Autopsy",
+        "FTK Imager",
+        "Digital Forensics",
+        "Evidence Recovery"
+      ],
       "github": "https://github.com/uly0-0/Digital_Forensics-EnCase_Image_Analysis",
       "pdf": "/resume/Digital_Forensic_Examination_Report_JimmyWilson.pdf",
       "featured": true
@@ -79,7 +113,11 @@
       "title": "Archivr - Media Recommendation",
       "description": "Archivr is a website that serves a one-stop hub for tracking, rating, and discussing your favorite movies and TV. It allows you to share your thoughts, join discussions, and discover new favorites based on personalized recommendations. ",
       "image": "/images/Archivr.png",
-      "tech": ["SQL", "Digital Ocean", "Cloud hosting"],
+      "tech": [
+        "SQL",
+        "Digital Ocean",
+        "Cloud hosting"
+      ],
       "github": "https://github.com/Junqor/Archivr?tab=readme-ov-file",
       "external": "https://archivr.vercel.app/",
       "featured": true
@@ -89,7 +127,11 @@
       "title": "Phishing URL Detector",
       "description": "A phishing URL detector that uses machine learning to analyze URLs and identify potential phishing threats. The model is trained on a dataset of known phishing and legitimate URLs, utilizing features such as URL length, presence of special characters, and domain age to make predictions.",
       "image": "/images/phishing.png",
-      "tech": ["Python", "Machine Learning", "Phishing Detection"],
+      "tech": [
+        "Python",
+        "Machine Learning",
+        "Phishing Detection"
+      ],
       "github": "https://github.com/uly0-0/PhishingWebsiteClassifierCSCI167Project",
       "external": "https://example.com",
       "featured": false
@@ -99,7 +141,12 @@
       "title": "Hospital Network Design and Implementation - Packet Tracer",
       "description": "Designed and implemented a secure network infrastructure for a hospital environment, incorporating VLAN segmentation, firewall rules, and intrusion detection systems to protect sensitive patient data and ensure compliance with healthcare regulations.",
       "image": "/images/Network.jpg",
-      "tech": ["Network Configuration", "Network Administration", "Packet Tracer", "Cisco Networking"],
+      "tech": [
+        "Network Configuration",
+        "Network Administration",
+        "Packet Tracer",
+        "Cisco Networking"
+      ],
       "github": "https://github.com",
       "external": "https://example.com",
       "featured": false
@@ -116,7 +163,12 @@
       "url": "",
       "mdFile": "Flag in Flame Writeup.md",
       "madeAt": "picoCTF",
-      "tags": ["Digital Forensics", "Base64", "Hex Decoding", "CTF"],
+      "tags": [
+        "Digital Forensics",
+        "Base64",
+        "Hex Decoding",
+        "CTF"
+      ],
       "featured": true
     },
     {
@@ -129,7 +181,12 @@
       "url": "",
       "mdFile": "Hidden In Plain Sight Writeup.md",
       "madeAt": "picoCTF",
-      "tags": ["Digital Forensics", "Steganography", "EXIF", "CTF"],
+      "tags": [
+        "Digital Forensics",
+        "Steganography",
+        "EXIF",
+        "CTF"
+      ],
       "featured": true
     },
     {
@@ -142,7 +199,12 @@
       "url": "",
       "mdFile": "Log Hunt Writeup.md",
       "madeAt": "picoCTF",
-      "tags": ["Digital Forensics", "Log Analysis", "Encoding", "CTF"],
+      "tags": [
+        "Digital Forensics",
+        "Log Analysis",
+        "Encoding",
+        "CTF"
+      ],
       "featured": false
     },
     {
@@ -155,7 +217,12 @@
       "url": "",
       "mdFile": "Riddle Registry Writeup.md",
       "madeAt": "picoCTF",
-      "tags": ["Digital Forensics", "PDF Forensics", "Metadata", "CTF"],
+      "tags": [
+        "Digital Forensics",
+        "PDF Forensics",
+        "Metadata",
+        "CTF"
+      ],
       "featured": false
     },
     {
@@ -167,7 +234,12 @@
       "image": "/images/facedetection.jpg",
       "url": "/resume/Enhanced Facial Detection.pdf",
       "madeAt": "Cal State Fresno",
-      "tags": ["Deep Learning", "CNN", "Python", "OpenCV"],
+      "tags": [
+        "Deep Learning",
+        "CNN",
+        "Python",
+        "OpenCV"
+      ],
       "featured": true
     },
     {
@@ -180,7 +252,12 @@
       "url": "/resume/Detecting PhishingWebsites A Deep Learning Approach with MLP.pdf",
       "mdFile": "Detecting Phishing Websites - A Deep Learning Approach with MLP.md",
       "madeAt": "Cal State Fresno",
-      "tags": ["Machine Learning", "MLP", "Python", "Cybersecurity"],
+      "tags": [
+        "Machine Learning",
+        "MLP",
+        "Python",
+        "Cybersecurity"
+      ],
       "featured": true
     },
     {
@@ -193,7 +270,12 @@
       "url": "",
       "mdFile": "ethernet-arp-lab.md",
       "madeAt": "Cal State Fresno",
-      "tags": ["Wireshark", "Ethernet", "ARP", "Networking"],
+      "tags": [
+        "Wireshark",
+        "Ethernet",
+        "ARP",
+        "Networking"
+      ],
       "featured": false
     },
     {
@@ -206,7 +288,12 @@
       "url": "",
       "mdFile": "ip-lab.md",
       "madeAt": "Cal State Fresno",
-      "tags": ["Wireshark", "IPv4", "Fragmentation", "Networking"],
+      "tags": [
+        "Wireshark",
+        "IPv4",
+        "Fragmentation",
+        "Networking"
+      ],
       "featured": false
     },
     {
@@ -219,7 +306,12 @@
       "url": "",
       "mdFile": "tcp-lab.md",
       "madeAt": "Cal State Fresno",
-      "tags": ["Wireshark", "TCP", "Congestion Control", "Networking"],
+      "tags": [
+        "Wireshark",
+        "TCP",
+        "Congestion Control",
+        "Networking"
+      ],
       "featured": false
     },
     {
@@ -232,7 +324,11 @@
       "url": "",
       "mdFile": "http-lab.md",
       "madeAt": "Cal State Fresno",
-      "tags": ["Wireshark", "HTTP", "Networking"],
+      "tags": [
+        "Wireshark",
+        "HTTP",
+        "Networking"
+      ],
       "featured": false
     }
   ]
